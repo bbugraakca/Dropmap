@@ -1,0 +1,17 @@
+> api@0.0.0 dev C:\ext\apps\api
+> tsx watch src/server.ts
+
+FastifyError: logger options only accepts a configuration object.
+    at FastifyError (C:\ext\node_modules\.pnpm\@fastify+error@4.2.0\node_modules\@fastify\error\index.js:28:14)
+    at createLogger (C:\ext\node_modules\.pnpm\fastify@5.8.4\node_modules\fastify\lib\logger-factory.js:100:11)
+    at processOptions (C:\ext\node_modules\.pnpm\fastify@5.8.4\node_modules\fastify\fastify.js:867:33)
+    at fastify (C:\ext\node_modules\.pnpm\fastify@5.8.4\node_modules\fastify\fastify.js:95:7)
+    at buildApp (C:\ext\apps\api\src\app.ts:24:15)
+    at main (C:\ext\apps\api\src\server.ts:39:21)
+    at <anonymous> (C:\ext\apps\api\src\server.ts:65:1)
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:671:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  code: 'FST_ERR_LOG_INVALID_LOGGER_CONFIG',
+  statusCode: 500
+}

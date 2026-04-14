@@ -1,0 +1,25 @@
+{
+  "name": "dropship-saas",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "dev:stack": "cross-env API_EMBED_WORKER=0 concurrently -n api,worker,web -c blue,magenta,green \"pnpm --filter api dev\" \"pnpm --filter api worker\" \"pnpm --filter web dev\"",
+    "lint": "turbo run lint",
+    "db:generate": "pnpm --filter @repo/db exec prisma generate",
+    "db:migrate": "pnpm --filter @repo/db exec prisma migrate dev",
+    "db:push": "pnpm --filter @repo/db exec prisma db push",
+    "db:seed": "pnpm --filter @repo/db exec prisma db seed",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "concurrently": "^9.1.2",
+    "cross-env": "^10.1.0",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}
